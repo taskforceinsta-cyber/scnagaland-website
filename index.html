@@ -136,7 +136,7 @@ section{position:relative}
 .about{background:var(--navy-800)}
 .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
 .about-quote{font-family:'Archivo',sans-serif;font-weight:600;font-size:22px;line-height:1.4;color:#fff;border-left:3px solid var(--red);padding-left:22px;margin:26px 0}
-.about p{color:rgba(255,255,255,.74);font-size:15.5px;margin-bottom:16px}
+.about p{color:rgba(255,255,255,.74);font-size:15.5px;margin-bottom:16px;text-align:justify}
 .values-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin-top:26px}
 .values-grid .v{display:flex;align-items:center;gap:10px;font-family:'Archivo',sans-serif;font-weight:600;font-size:13.5px;color:#fff}
 .values-grid .v svg{width:16px;height:16px;color:var(--blue-bright);flex:none}
@@ -144,7 +144,7 @@ section{position:relative}
 .about-photo img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:4/5}
 
 .academy{background:var(--navy-900);overflow:hidden}
-.academy-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.academy-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px}
 .acard{background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);border-radius:var(--r);overflow:hidden;transition:transform .4s var(--ease)}
 .acard:hover{transform:translateY(-6px)}
 .acard .aimg{aspect-ratio:16/10;overflow:hidden}
@@ -152,7 +152,7 @@ section{position:relative}
 .acard .abody{padding:28px 30px}
 .acard .tag{font-family:'Archivo',sans-serif;font-weight:700;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--red-bright);background:rgba(214,32,43,.14);padding:6px 12px;border-radius:999px;display:inline-block;margin-bottom:14px}
 .acard h3{font-size:21px;margin-bottom:10px;color:#fff}
-.acard p{font-size:14.5px;color:rgba(255,255,255,.68);line-height:1.6}
+.acard p{font-size:14.5px;color:rgba(255,255,255,.68);line-height:1.6;text-align:justify}
 .reg-box{margin-top:26px;background:linear-gradient(150deg,rgba(214,32,43,.16),rgba(30,95,217,.1));border:1px solid rgba(214,32,43,.35);border-radius:var(--r);padding:32px 34px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
 .reg-box .rt h3{font-size:20px;margin-bottom:6px}
 .reg-box .rt p{font-size:14px;color:rgba(255,255,255,.75)}
@@ -294,13 +294,13 @@ footer{background:var(--navy-900);padding:56px 0 30px;border-top:1px solid rgba(
     <div class="hero-copy">
       <span class="eyebrow">Building Pathways Since 2018</span>
       <h1 style="margin-top:20px">Football is how we build <span class="hl">the next generation</span> of Nagaland.</h1>
-      <p class="sub">SC Nagaland trains footballers of all ages in Dimapur — boys and girls, from grassroots youth through to senior players — through structured coaching, competitive football, and international exposure. More than a club: a platform for youth development, education, and community.</p>
+      <p class="sub">SC Nagaland trains footballers of all ages across Nagaland — boys and girls, from grassroots youth through to senior players — through structured coaching, competitive football, and international exposure. More than a club: a platform for youth development, education, and community.</p>
       <div class="hero-cta">
         <a href="#academy" class="btn btn-red">Register for Free Training <span class="arr">→</span></a>
         <a href="#about" class="btn btn-ghost">Our Story</a>
       </div>
       <div class="hero-badges">
-        <div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4L12 17l-6.3 4.4L8 14 2 9.4h7.6z"/></svg>2 Academy Centres, Nagaland</div>
+        <div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4L12 17l-6.3 4.4L8 14 2 9.4h7.6z"/></svg>3 Academy Centres, Nagaland</div>
         <div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/></svg>Partnered with clubs in Thailand &amp; Poland</div>
         <div class="b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Open to boys &amp; girls, no bias</div>
       </div>
@@ -312,7 +312,7 @@ footer{background:var(--navy-900);padding:56px 0 30px;border-top:1px solid rgba(
 <div class="strip">
   <div class="wrap">
     <div class="s"><div class="n">2018</div><div class="l">Founded in Nagaland</div></div>
-    <div class="s"><div class="n">2</div><div class="l">Academy centres in Nagaland</div></div>
+    <div class="s"><div class="n">3</div><div class="l">Academy centres in Nagaland</div></div>
     <div class="s"><div class="n">All Ages</div><div class="l">Welcomed, boys &amp; girls</div></div>
     <div class="s"><div class="n">3</div><div class="l">International partner clubs</div></div>
   </div>
@@ -347,7 +347,7 @@ footer{background:var(--navy-900);padding:56px 0 30px;border-top:1px solid rgba(
     <div class="sec-head reveal">
       <span class="eyebrow">Football Academy</span>
       <h2>Year-round training, right here in Nagaland.</h2>
-      <p class="lead">Two dedicated centres provide structured, age-appropriate coaching for boys and girls — building technical ability, game intelligence, and character from the very first session.</p>
+      <p class="lead">Three dedicated centres provide structured, age-appropriate coaching for boys and girls — including a new centre in Mon — building technical ability, game intelligence, and character from the very first session.</p>
     </div>
     <div class="academy-grid">
       <div class="acard reveal d1">
@@ -364,6 +364,14 @@ footer{background:var(--navy-900);padding:56px 0 30px;border-top:1px solid rgba(
           <span class="tag">St. John School &amp; College</span>
           <h3>School &amp; College Football Academy</h3>
           <p>Football development combined with education — encouraging students to pursue sporting excellence while maintaining academic responsibility. By bringing professional coaching directly into the school environment, players never have to compromise their education for the game.</p>
+        </div>
+      </div>
+      <div class="acard reveal d3">
+        <div class="aimg"><img src="assets/grassroots-match.jpg" alt="SC Nagaland grassroots football session in Mon"></div>
+        <div class="abody">
+          <span class="tag">Upcoming — Mon</span>
+          <h3>Mon Football Academy</h3>
+          <p>SC Nagaland's newest centre, bringing structured coaching to Mon district as part of the club's push for rural outreach through sports — extending the same coaching standards to communities that have never had access to organised football before.</p>
         </div>
       </div>
     </div>
@@ -427,7 +435,7 @@ footer{background:var(--navy-900);padding:56px 0 30px;border-top:1px solid rgba(
       <div class="yr reveal d1">
         <div class="yrn">2018 – 2021</div>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Trained the U-15 women's state team alongside the Department of Youth Resources &amp; Sports, under a UEFA 'A' coach</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Collaborated with the Department of Youth Resources &amp; Sports in training the State women's team under a UEFA 'A' certified coach</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Secured a trial for Ratobe Zeliang at Hannover 96 (Bundesliga 1)</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Managed India's first women's team to compete at the Gothia Cup, Sweden — and marched in the opening ceremony parade of nations</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Secured a signing with Lila Torg FF, a professional Division 3 club in Sweden</li>
@@ -451,6 +459,7 @@ footer{background:var(--navy-900);padding:56px 0 30px;border-top:1px solid rgba(
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Facilitated a full-season signing in Poland for a player from New Delhi</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Two footballers sent to Thonburi United (Thailand) for two months of professional trials</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Ran free grassroots football &amp; futsal clinics across remote and underserved areas of Nagaland</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>District champions of the State Level Men's Futsal Championship</li>
         </ul>
       </div>
     </div>
